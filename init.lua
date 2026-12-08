@@ -45,4 +45,4 @@ require "selectnull.lsp"
 
 require("selectnull.highlight-search").init(150)
 
-require("selectnull.colorschemes").select "srcery"
+require("selectnull.colorschemes").select "kintsugi-dark"
