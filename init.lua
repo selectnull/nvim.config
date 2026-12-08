@@ -43,4 +43,6 @@ require("codeexplorer").setup { key = "<C-CR>" }
 require "selectnull.completion"
 require "selectnull.lsp"
 
+require("selectnull.highlight-search").init(150)
+
 require("selectnull.colorschemes").select "srcery"
